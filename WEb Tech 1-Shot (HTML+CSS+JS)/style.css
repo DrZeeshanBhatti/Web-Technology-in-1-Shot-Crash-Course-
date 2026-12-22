@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+}
+
+h1 {
+    color: white;
+    background-color: darkgray;
+    margin: 0px;
+    padding: 20px;
+    
+}
+
+p{
+    font-size: 14px;
+    margin: 10px;
+}
+
+div.navbar {
+    background-color: rgb(25, 4, 4);
+    overflow: hidden;
+    
+}
+
+div.navbar a{
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    
+}
+div.navbar a:hover{
+    background-color: white;
+    color: black;
+}
+
+div.column {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+div.column1 {
+    flex: 1;
+    width: 50%;
+    background-color: lightgray;
+    padding: 5px;
+}   

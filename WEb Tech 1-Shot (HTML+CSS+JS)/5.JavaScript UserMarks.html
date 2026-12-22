@@ -1,0 +1,50 @@
+<html>
+
+<head>
+    <title>JavcaScript Example</title>
+    <script>
+
+
+    </script>
+</head>
+
+<body>
+    <script>
+
+    </script>
+    <h1>JavaScript Example</h1>
+
+    <p id="demo">Student Information</p> 
+   
+    <br>
+    <label for="student">Student Name:</label>
+    <input type="text" id="student" placeholder="Enter your name">
+    
+    <br><br>
+    <label  for="marks">Marks:</label>
+    <input type="text" id="marks" placeholder="Enter your marks">
+    
+    <br><br>
+    <button type="button" onclick="changeText()">Click Me!</button>
+
+    <h2 id="result">Student Grade is: </h2>
+
+    <script>
+        function changeText() {
+            let marks = document.getElementById("marks").value;
+            let grade = ""; 
+            
+            if(marks < 50) {
+                grade = "FAIL";
+            } else {
+                grade = "PASS";
+            }
+
+            document.getElementById("result").innerHTML = "Student Grade is: " + grade;
+        }
+    </script>
+
+    
+
+</body>
+</html>
